@@ -1,0 +1,31 @@
+FeelSpector - Free Use License
+Copyright (c) 2026 Earl Lamont Montgomery / Cook'N-IT. All rights reserved except what is allowed here.
+
+"FeelSpector" means the program, its setup, its portable version, the AI Pack maker and the texts that come with them.
+
+1. YOU MAY
+   - use FeelSpector for free, on as many computers as you like, for yourself or for your work;
+   - do what you want with the music, reports and files you make with it. They're yours. FeelSpector claims nothing in them. You still need the rights to the
+     songs you put in;
+   - give copies of FeelSpector to others for free, unchanged and complete, with this license.
+
+2. YOU MAY NOT
+   - sell FeelSpector, rent it out, or ask money for a copy of it, on its own or as part of something else;
+   - change FeelSpector, or pass on a changed version;
+   - take it apart to get at its source code, or remove its name or this license;
+   - say that FeelSpector is yours.
+
+3. THE PARTS MADE BY OTHERS
+   FeelSpector contains work by others (Qt, FFmpeg, libsndfile, Python and more). Those parts have their own licenses, and nothing in this license takes away a
+   right they give you. The list and the full texts are in the LICENSES folder. For the parts under the LGPL this means: you may replace them with your own version,
+   change FeelSpector for your own use as far as that needs, and reverse engineer it to find mistakes in such a change.
+   The AI Pack maker downloads programs and models from their own makers. Those have their own licenses too.
+
+4. NO WARRANTY
+   FeelSpector comes as it is, without any warranty. A score is a measurement, not a promise of a hit. As far as the law allows, Cook'N-IT isn't liable for any
+   damage or loss that comes from using it or from not being able to use it. Keep copies of your music.
+
+5. THE END OF IT
+   Break these rules, and your right to use FeelSpector stops.
+
+Want something this license doesn't allow? Ask Cook'N-IT: https://github.com/cookn-it
